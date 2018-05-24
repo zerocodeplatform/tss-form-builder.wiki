@@ -6,5 +6,7 @@ Welcome to the tss-form-builder.
 
 * import the module in the app.module.ts file.
 
-* 
+* import the type in the imports of @NgModule.
+
+* use the selector tag in the component.html.
   
